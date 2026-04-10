@@ -1,0 +1,17 @@
+# Dependências comuns
+node_modules/
+venv/
+.env
+
+# Logs e cache
+*.log
+*.tmp
+*.swp
+.cache/
+dist/
+
+# Configurações locais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
